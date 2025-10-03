@@ -1,0 +1,22 @@
+[
+  {
+    "name": "Gold Ring",
+    "popularityScore": 85,
+    "weight": 10,
+    "images": [
+      "https://example.com/ring_gold.jpg",
+      "https://example.com/ring_silver.jpg",
+      "https://example.com/ring_black.jpg"
+    ]
+  },
+  {
+    "name": "Necklace",
+    "popularityScore": 70,
+    "weight": 20,
+    "images": [
+      "https://example.com/necklace_gold.jpg",
+      "https://example.com/necklace_silver.jpg",
+      "https://example.com/necklace_black.jpg"
+    ]
+  }
+]
